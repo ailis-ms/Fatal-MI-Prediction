@@ -507,6 +507,15 @@ ranfor_acc
 
 
 
+#------------------------------------------------------------------------------
+# Sources used in code development:
+# https://www.geeksforgeeks.org/r-language/how-do-you-create-a-factor-variable-in-r/
+# https://www.geeksforgeeks.org/r-language/dataexplorer-in-r/
+# https://ggplot2.tidyverse.org/reference/ggtheme.html
+# https://www.statology.org/expand-grid-r/
+# https://www.geeksforgeeks.org/r-language/plotting-roc-curve-in-r-programming/
+#------------------------------------------------------------------------------
+
 
 
 
